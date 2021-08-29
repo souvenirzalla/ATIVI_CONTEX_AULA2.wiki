@@ -1,0 +1,4 @@
+Welcome to the ATIVI_CONTEX_AULA2 wiki!
+
+O projeto "Operacionalização do ZeroG" tem por objetivo desenvolver um sistema de interação por meio de tablets sem fios que permite mobilidade ao usuário com o firmware desse mecanismo. 
+O sistema permitirá ao usuário, em geral um terapeuta a executar e controlar o "stetup" de cada sessão terapêutica a fisiologia e as dificuldades particulares do paciente. O mecanismo ZeroG permite a pacientes com membros inferiores amputados de diferentes graus a treinarem o ato de andar com próteses de modo assistido por meio de um sistema que suspende o paciente controlando (real ou menor) o peso do paciente sobre suas as pernas, bem como evitando quedas quando do paciente pisar e andar de modo inadequado o que eventualmente poderia levá-lo a quedas sem a segurança do mecanismo ZeroG que o prende por tiras suspensas a um trilho preso ao teto do local da terapia.
